@@ -1,0 +1,4 @@
+*.js
+.venv/
+__pycache__/
+*.pyc
