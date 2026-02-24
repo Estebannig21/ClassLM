@@ -7,7 +7,7 @@ app = FastAPI()
 async def read_root(promt):
     from google import genai
 
-    client = genai.Client(api_key="AIzaSyBNK0sPvxyTiDsZ47ItLQ5UwDJIlA5zwd0")
+    client = genai.Client(api_key="AIzaSyDGzlRsxv2-r9x1j495VWp5DIVWdkfVwuA")
 
     response = client.models.generate_content(
         model="gemini-3-flash-preview",
