@@ -6,8 +6,10 @@ app = FastAPI()
 @app.get("/LM/{promt}")
 async def read_root(promt):
     from google import genai
+    from dotenv import load_dotenv
 
-    client = genai.Client(api_key="AIzaSyDGzlRsxv2-r9x1j495VWp5DIVWdkfVwuA")
+    client = genai.Client()
+    load_dotenv()
 
     response = client.models.generate_content(
         model="gemini-3-flash-preview",
